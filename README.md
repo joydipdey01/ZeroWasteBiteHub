@@ -1,10 +1,10 @@
-# ZeroWasteBite
+# ZeroWasteBiteHub
 
 **Rescue food. Reduce waste. Make food affordable.**
 
 ZeroWasteBite is a local, real-time web platform that connects people who have surplus food (event organisers, caterers, restaurants, cafes, bakeries, street vendors) with nearby NGOs and budget buyers. Surplus food is either **donated free to NGOs** or **sold at a low price to nearby buyers**, and every listing carries a **live Best-Before timer** so only food that is still safe can be accepted or reserved.
 
-- **Live demo:** https://zerowastebite-eight.vercel.app
+- **Live demo:** [https://zerowastebitehub.vercel.app]
 - **Source code:**[https://github.com/joydipdey01/ZeroWasteBiteHub]
 - **Team:** NexaForge
 - **Project status:** **~50% complete (working MVP demo)**. The core rescue loop works end to end. Payment gateway, home delivery with delivery partners, AI integration and phone verification are the remaining 50% (see [Future Features](#future-features-full-plan) and [Roadmap](#roadmap-the-remaining-50)).
